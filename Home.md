@@ -1,3 +1,3 @@
 Welcome to the FullPotential wiki!
 
-* Modding
+* [Modding](https://github.com/pdavis86/FullPotential/wiki/Modding)
